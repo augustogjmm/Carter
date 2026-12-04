@@ -1,11 +1,9 @@
 {
   "protocol": "CARTER-OHLCV-STATIC-1",
-  "generatedAt": "2026-12-04T01:14:41.150Z",
-  "lastCandle": 1796328000000,
+  "generatedAt": "2026-12-04T13:55:49.773Z",
+  "lastCandle": 1796371200000,
   "source": "Binance Spot read-only via GitHub Actions; NO quote L2",
   "files": [
-    "data/ohlcv/AAVEUSDT-1d.json",
-    "data/ohlcv/AAVEUSDT-4h.json",
     "data/ohlcv/ADAUSDT-1d.json",
     "data/ohlcv/ADAUSDT-4h.json",
     "data/ohlcv/AVAXUSDT-1d.json",
@@ -54,7 +52,6 @@
     "data/ohlcv/ZECUSDT-4h.json"
   ],
   "symbols": [
-    "AAVEUSDT",
     "ADAUSDT",
     "AVAXUSDT",
     "BCHUSDT",
