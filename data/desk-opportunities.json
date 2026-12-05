@@ -2,8 +2,8 @@
   "engine": "CTD-ELIGIBILITY-1.0",
   "strategy": "TL-BASE-MTF-VP-EXPERIMENTAL",
   "audited": false,
-  "generatedAt": "2026-12-04T23:21:14.488Z",
-  "lastCandle": 1796400000000,
+  "generatedAt": "2026-12-05T08:02:25.503Z",
+  "lastCandle": 1796443200000,
   "rankCount": 50,
   "eligibleChecked": 0,
   "candidates": 0,
@@ -12,7 +12,7 @@
       "rank": 1,
       "symbol": "BTC",
       "name": "Bitcoin",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -28,7 +28,7 @@
       "rank": 3,
       "symbol": "ETH",
       "name": "Ethereum",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -44,7 +44,7 @@
       "rank": 5,
       "symbol": "BNB",
       "name": "BNB",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -52,7 +52,7 @@
       "rank": 6,
       "symbol": "XRP",
       "name": "XRP",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -60,7 +60,7 @@
       "rank": 7,
       "symbol": "SOL",
       "name": "Solana",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -76,7 +76,7 @@
       "rank": 9,
       "symbol": "TRX",
       "name": "TRON",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -84,17 +84,17 @@
       "rank": 10,
       "symbol": "ZEC",
       "name": "Zcash",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
-      "reason": "EMA10>EMA55 SÍ · Giro MOM NO · ADX decreciente desde ≥23 NO"
+      "reason": "EMA10>EMA55 SÍ · Giro MOM NO · ADX decreciente desde ≥23 SÍ"
     },
     {
       "rank": 11,
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
-      "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
+      "reason": "EMA10>EMA55 NO · Giro MOM SÍ · ADX decreciente desde ≥23 NO"
     },
     {
       "rank": 12,
@@ -108,7 +108,7 @@
       "rank": 13,
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -124,7 +124,7 @@
       "rank": 15,
       "symbol": "LINK",
       "name": "Chainlink",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -156,7 +156,7 @@
       "rank": 19,
       "symbol": "ADA",
       "name": "Cardano",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -172,41 +172,41 @@
       "rank": 21,
       "symbol": "NEAR",
       "name": "NEAR Protocol",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
-      "reason": "EMA10>EMA55 SÍ · Giro MOM NO · ADX decreciente desde ≥23 SÍ"
+      "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
     {
       "rank": 22,
       "symbol": "XLM",
       "name": "Stellar",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
-      "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
+      "reason": "EMA10>EMA55 NO · Giro MOM SÍ · ADX decreciente desde ≥23 NO"
     },
     {
       "rank": 23,
       "symbol": "BCH",
       "name": "Bitcoin Cash",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
     {
       "rank": 24,
+      "symbol": "XAUT",
+      "name": "Tether Gold",
+      "lastCandle": 1796443200000,
+      "status": "ESPERAR",
+      "reason": "EMA10>EMA55 SÍ · Giro MOM NO · ADX decreciente desde ≥23 NO"
+    },
+    {
+      "rank": 25,
       "symbol": "BTW",
       "name": "Bitway",
       "lastCandle": null,
       "status": "SIN_PAR",
       "reason": "Sin par USDT spot activo en Binance"
-    },
-    {
-      "rank": 25,
-      "symbol": "XAUT",
-      "name": "Tether Gold",
-      "lastCandle": 1796400000000,
-      "status": "ESPERAR",
-      "reason": "EMA10>EMA55 SÍ · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
     {
       "rank": 26,
@@ -228,7 +228,7 @@
       "rank": 28,
       "symbol": "LTC",
       "name": "Litecoin",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -244,7 +244,7 @@
       "rank": 30,
       "symbol": "AVAX",
       "name": "Avalanche",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -258,6 +258,22 @@
     },
     {
       "rank": 32,
+      "symbol": "SUI",
+      "name": "Sui",
+      "lastCandle": 1796443200000,
+      "status": "ESPERAR",
+      "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
+    },
+    {
+      "rank": 33,
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "lastCandle": 1796443200000,
+      "status": "ESPERAR",
+      "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
+    },
+    {
+      "rank": 34,
       "symbol": "PYUSD",
       "name": "PayPal USD",
       "lastCandle": null,
@@ -265,28 +281,12 @@
       "reason": "Stablecoin / activo estable"
     },
     {
-      "rank": 33,
-      "symbol": "SUI",
-      "name": "Sui",
-      "lastCandle": 1796400000000,
-      "status": "ESPERAR",
-      "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
-    },
-    {
-      "rank": 34,
+      "rank": 35,
       "symbol": "USYC",
       "name": "Circle USYC",
       "lastCandle": null,
       "status": "EXCLUIDO",
       "reason": "Stablecoin / activo estable"
-    },
-    {
-      "rank": 35,
-      "symbol": "UNI",
-      "name": "Uniswap",
-      "lastCandle": 1796400000000,
-      "status": "ESPERAR",
-      "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
     {
       "rank": 36,
@@ -308,7 +308,7 @@
       "rank": 38,
       "symbol": "GRAM",
       "name": "Gram (prev. Toncoin)",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -316,7 +316,7 @@
       "rank": 39,
       "symbol": "HBAR",
       "name": "Hedera",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
@@ -324,36 +324,44 @@
       "rank": 40,
       "symbol": "SHIB",
       "name": "Shiba Inu",
-      "lastCandle": 1796400000000,
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
     {
       "rank": 41,
-      "symbol": "QNT",
-      "name": "Quant",
-      "lastCandle": 1796400000000,
+      "symbol": "TAO",
+      "name": "Bittensor",
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
     {
       "rank": 42,
-      "symbol": "PAXG",
-      "name": "PAX Gold",
-      "lastCandle": 1796400000000,
-      "status": "ESPERAR",
-      "reason": "EMA10>EMA55 SÍ · Giro MOM NO · ADX decreciente desde ≥23 NO"
-    },
-    {
-      "rank": 43,
-      "symbol": "TAO",
-      "name": "Bittensor",
-      "lastCandle": 1796400000000,
+      "symbol": "QNT",
+      "name": "Quant",
+      "lastCandle": 1796443200000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
     {
+      "rank": 43,
+      "symbol": "PAXG",
+      "name": "PAX Gold",
+      "lastCandle": 1796443200000,
+      "status": "ESPERAR",
+      "reason": "EMA10>EMA55 SÍ · Giro MOM NO · ADX decreciente desde ≥23 NO"
+    },
+    {
       "rank": 44,
+      "symbol": "CRO",
+      "name": "Cronos",
+      "lastCandle": null,
+      "status": "SIN_PAR",
+      "reason": "Sin par USDT spot activo en Binance"
+    },
+    {
+      "rank": 45,
       "symbol": "BUIDL",
       "name": "BlackRock USD Institutional Digital Liquidity Fund",
       "lastCandle": null,
@@ -361,20 +369,12 @@
       "reason": "Sin par USDT spot activo en Binance"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "symbol": "USDF",
       "name": "Falcon USD",
       "lastCandle": null,
       "status": "EXCLUIDO",
       "reason": "Stablecoin / activo estable"
-    },
-    {
-      "rank": 46,
-      "symbol": "CRO",
-      "name": "Cronos",
-      "lastCandle": null,
-      "status": "SIN_PAR",
-      "reason": "Sin par USDT spot activo en Binance"
     },
     {
       "rank": 47,
