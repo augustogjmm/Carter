@@ -1,7 +1,7 @@
 {
   "protocol": "CARTER-OHLCV-STATIC-1",
-  "generatedAt": "2026-12-18T15:08:17.361Z",
-  "lastCandle": 1797580800000,
+  "generatedAt": "2026-12-18T20:38:20.351Z",
+  "lastCandle": 1797609600000,
   "source": "Binance Spot read-only via GitHub Actions; NO quote L2",
   "files": [
     "data/ohlcv/ADAUSDT-1d.json",
@@ -85,11 +85,11 @@
   "failed": [
     {
       "symbol": "HYPEUSDT",
-      "reason": "Descarga HYPEUSDT 1d: HTTP 451 · api1.binance.com"
+      "reason": "Descarga HYPEUSDT 1d: Cobertura incompleta de última vela cerrada"
     },
     {
       "symbol": "GRAMUSDT",
-      "reason": "Descarga GRAMUSDT 1d: HTTP 451 · api1.binance.com"
+      "reason": "Descarga GRAMUSDT 1d: Cobertura incompleta de última vela cerrada"
     }
   ]
 }
