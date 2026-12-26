@@ -1,7 +1,7 @@
 {
   "protocol": "CARTER-OHLCV-STATIC-1",
-  "generatedAt": "2026-12-26T14:59:26.742Z",
-  "lastCandle": 1798272000000,
+  "generatedAt": "2026-12-26T20:12:44.126Z",
+  "lastCandle": 1798300800000,
   "source": "Binance Spot read-only via GitHub Actions; NO quote L2",
   "files": [
     "data/ohlcv/ADAUSDT-1d.json",
