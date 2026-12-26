@@ -2,7 +2,7 @@
   "engine": "CTD-ELIGIBILITY-1.0",
   "strategy": "TL-BASE-MTF-VP-EXPERIMENTAL",
   "audited": false,
-  "generatedAt": "2026-12-26T20:12:30.808Z",
+  "generatedAt": "2026-12-26T23:46:38.376Z",
   "lastCandle": 1798300800000,
   "rankCount": 50,
   "eligibleChecked": 3,
@@ -225,16 +225,16 @@
     },
     {
       "rank": 26,
-      "symbol": "XAUT",
-      "name": "Tether Gold",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
       "lastCandle": 1798300800000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
     },
     {
       "rank": 27,
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
+      "symbol": "XAUT",
+      "name": "Tether Gold",
       "lastCandle": 1798300800000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 NO · Giro MOM NO · ADX decreciente desde ≥23 NO"
@@ -376,19 +376,19 @@
     },
     {
       "rank": 43,
-      "symbol": "OKB",
-      "name": "OKB",
-      "lastCandle": null,
-      "status": "SIN_PAR",
-      "reason": "Sin par USDT spot activo en Binance"
-    },
-    {
-      "rank": 44,
       "symbol": "ENA",
       "name": "Ethena",
       "lastCandle": 1798300800000,
       "status": "ESPERAR",
       "reason": "EMA10>EMA55 SÍ · Giro MOM NO · ADX decreciente desde ≥23 SÍ"
+    },
+    {
+      "rank": 44,
+      "symbol": "OKB",
+      "name": "OKB",
+      "lastCandle": null,
+      "status": "SIN_PAR",
+      "reason": "Sin par USDT spot activo en Binance"
     },
     {
       "rank": 45,
@@ -416,6 +416,14 @@
     },
     {
       "rank": 48,
+      "symbol": "USDF",
+      "name": "Falcon USD",
+      "lastCandle": null,
+      "status": "EXCLUIDO",
+      "reason": "Stablecoin / activo estable"
+    },
+    {
+      "rank": 49,
       "symbol": "PEPE",
       "name": "Pepe",
       "lastCandle": 1798300800000,
@@ -436,14 +444,6 @@
         "profileQuality": "PERFIL ESTIMADO OHLCV"
       },
       "source": "Binance Spot data-api.binance.vision"
-    },
-    {
-      "rank": 49,
-      "symbol": "USDF",
-      "name": "Falcon USD",
-      "lastCandle": null,
-      "status": "EXCLUIDO",
-      "reason": "Stablecoin / activo estable"
     },
     {
       "rank": 50,
