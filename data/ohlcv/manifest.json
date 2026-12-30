@@ -1,7 +1,7 @@
 {
   "protocol": "CARTER-OHLCV-STATIC-1",
-  "generatedAt": "2026-12-29T22:17:10.501Z",
-  "lastCandle": 1798560000000,
+  "generatedAt": "2026-12-30T06:50:30.083Z",
+  "lastCandle": 1798588800000,
   "source": "Binance Spot read-only via GitHub Actions; NO quote L2",
   "files": [
     "data/ohlcv/ADAUSDT-1d.json",
@@ -28,8 +28,6 @@
     "data/ohlcv/LTCUSDT-4h.json",
     "data/ohlcv/NEARUSDT-1d.json",
     "data/ohlcv/NEARUSDT-4h.json",
-    "data/ohlcv/PAXGUSDT-1d.json",
-    "data/ohlcv/PAXGUSDT-4h.json",
     "data/ohlcv/PEPEUSDT-1d.json",
     "data/ohlcv/PEPEUSDT-4h.json",
     "data/ohlcv/QNTUSDT-1d.json",
@@ -68,7 +66,6 @@
     "LINKUSDT",
     "LTCUSDT",
     "NEARUSDT",
-    "PAXGUSDT",
     "PEPEUSDT",
     "QNTUSDT",
     "SHIBUSDT",
